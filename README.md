@@ -1,4 +1,4 @@
-# Dr Zohreh Kaheh — research and teaching portfolio
+# Dr Zohreh Kaheh — research and teaching website
 
 Public website: https://dr-zohrehkaheh.github.io/
 
@@ -13,6 +13,4 @@ Public website: https://dr-zohrehkaheh.github.io/
 - Contact: `contact.html` — professional profile links
 - References, credits and privacy: `sources.html`
 
-The site uses static HTML and shared CSS with no analytics or contact forms. Academic information is based on the author's CV and confirmed publication preferences. Personal email, phone number and the original CV PDF are not published. Vaasa teaching is described as one guest session. Smart Grid-Ready Buildings is identified as proposal-development work.
-
-Preserve student attribution, software DOIs and the distinction between research software and related publications. Update page metadata and sitemap dates when changing content. GitHub Pages manages deployment and HTTPS.
+The site uses static HTML and shared stylesheets. GitHub Pages serves the site over HTTPS. The [software page](software.html) links each project to its repository and version DOI. The [sources page](sources.html) lists author credits and distinguishes the software records from related papers.
