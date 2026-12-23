@@ -1,0 +1,46 @@
+name: Prepublication responsive QA
+
+on:
+  push:
+    branches: [qa/academic-redesign-20261223]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: responsive-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  responsive-qa:
+    if: github.repository == 'DR-ZohrehKaheh/DR-ZohrehKaheh.github.io'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Check out the exact candidate commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install pinned QA dependencies
+        working-directory: .github/qa
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Install Chromium and its Linux dependencies
+        working-directory: .github/qa
+        run: npx playwright install --with-deps chromium
+      - name: Check every page and capture desktop and mobile layouts
+        run: node .github/qa/site-qa.mjs . qa-results
+      - name: Retain QA evidence in this repository
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: responsive-qa-${{ github.sha }}
+          path: qa-results/
+          retention-days: 7
+          if-no-files-found: warn
+          include-hidden-files: false
+          compression-level: 0
