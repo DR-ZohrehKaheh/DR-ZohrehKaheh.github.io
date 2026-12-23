@@ -7,7 +7,7 @@ Public website: https://dr-zohrehkaheh.github.io/
 - Home: `index.html`
 - Research & Projects: `research.html`
 - Teaching & Supervision: `teaching.html`
-- Research Software: `software.html` — six software projects, with DOI links and contributor credits
+- Research Software: `software.html` — seven software projects, with GitHub links, contributor credits and DOIs for archived releases
 - Publications: `publications.html`
 - About & CV: `about.html`
 - Contact: `contact.html` — professional profile links
