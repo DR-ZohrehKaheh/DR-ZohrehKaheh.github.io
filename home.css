@@ -1,0 +1,35 @@
+/* Homepage only. The artwork is decorative and carries no project data. */
+.hero.career {
+  display:block;
+  padding:clamp(42px,5.1vw,68px);
+}
+.hero.career::before {
+  background:
+    url("./assets/contours.svg") right 3% center / 43% auto no-repeat,
+    radial-gradient(ellipse at 86% 30%, #18435988, transparent 63%);
+}
+.hero.career .hero-copy { max-width:58% }
+.hero.career .hero-intro { max-width:35em; font-size:17px; line-height:1.65 }
+.hero.career .hero-field { font-weight:600 }
+.hero.career .background { margin:0 0 28px }
+@media (max-width:1000px) {
+  .hero.career .hero-copy { max-width:70% }
+  .hero.career::before { background-position:right -10vw center,center; opacity:.65 }
+}
+@media (max-width:760px) {
+  .hero.career { padding:32px 24px }
+  .hero.career .hero-copy { max-width:100% }
+  .hero.career .hero-intro { font-size:16px }
+  .hero.career::before { background-position:right -22vw top -12vw,center; background-size:64vw auto,cover; opacity:.34 }
+  .hero.career .background { margin-bottom:22px }
+  .hero.career .actions { row-gap:18px }
+}
+@media (max-width:480px) {
+  .hero.career h1 { font-size:clamp(33px,9.55vw,45px); letter-spacing:-.045em }
+  .hero.career .actions .button { width:100%; justify-content:space-between; gap:6px }
+}
+@media print {
+  .hero.career { padding:20px 0 }
+  .hero.career .hero-copy { max-width:none }
+}
+
