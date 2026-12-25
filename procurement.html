@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rI5smS4RYz3+KRmwZGfA7F8PSLpaksUgMeprKjXWXcs='; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What does resilience cost? | Dr Zohreh Kaheh</title>
+  <meta name="description" content="Compare four purchasing plans in a simulated supply chain. Change the share of stress weeks to see how cost and service move together.">
+  <meta name="author" content="Zohreh Kaheh">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0c2644">
+  <link rel="canonical" href="https://dr-zohrehkaheh.github.io/procurement.html">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./academy-theme.css?v=portfolio-20261225">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What does resilience cost? | Dr Zohreh Kaheh">
+  <meta property="og:description" content="Compare four purchasing plans in a simulated supply chain. Change the share of stress weeks to see how cost and service move together.">
+  <meta property="og:url" content="https://dr-zohrehkaheh.github.io/procurement.html">
+  <meta property="og:site_name" content="Dr Zohreh Kaheh">
+  <meta property="og:image" content="https://dr-zohrehkaheh.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dr Zohreh Kaheh — Machine learning, Bayesian computation and operations research. Helsinki, Finland.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What does resilience cost? | Dr Zohreh Kaheh">
+  <meta name="twitter:description" content="Compare four purchasing plans in a simulated supply chain. Change the share of stress weeks to see how cost and service move together.">
+  <meta name="twitter:image" content="https://dr-zohrehkaheh.github.io/assets/social-card.png">
+  <meta name="twitter:image:alt" content="Dr Zohreh Kaheh — Machine learning, Bayesian computation and operations research. Helsinki, Finland.">
+  <link rel="stylesheet" href="./projects.css">
+  <script defer src="./projects.js" integrity="sha256-rI5smS4RYz3+KRmwZGfA7F8PSLpaksUgMeprKjXWXcs="></script>
+</head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="header"><a class="brand" href="./"><span class="monogram" aria-hidden="true">ZK</span><span>Zohreh Kaheh<span class="brand-sub">Research &amp; applied analytics</span></span></a><nav class="desktop-nav" aria-label="Main navigation"><a href="./index.html">Home</a><a href="./software.html" aria-current="location">Applied Projects</a><a href="./research.html">Research &amp; Grants</a><a href="./teaching.html">Teaching &amp; Supervision</a><a href="./publications.html">Publications</a><a href="./about.html?v=education-20261020">About &amp; CV</a><a href="./contact.html">Contact</a></nav><nav class="short-nav" aria-label="Mobile navigation"><a href="./software.html" aria-current="location">Applied Projects</a><a href="./assets/Zohreh-Kaheh-CV.pdf" download>CV ↓</a><details><summary>Menu</summary><div><a href="./index.html">Home</a><a href="./research.html">Research &amp; Grants</a><a href="./teaching.html">Teaching &amp; Supervision</a><a href="./publications.html">Publications</a><a href="./about.html?v=education-20261020">About &amp; CV</a><a href="./contact.html">Contact</a></div></details></nav></header><main class="wrap explorer" id="main" tabindex="-1"><a class="back" href="./software.html#supply-chain-decision-lab">← Supply Chain Decision Lab</a>
+<h1>What does resilience cost?</h1>
+<p class="intro">Compare four purchasing plans in a simulated supply chain. Change the share of stress weeks to see how cost and service move together.</p>
+<section class="panel" aria-label="Policy comparison">
+<div class="inputs"><label for="weight">Share of stress weeks <output id="percent" for="weight">30%</output>
+<input id="weight" type="range" min="0" max="100" step="1" value="30"></label>
+<div class="presets"><button type="button" data-weight="0">Baseline</button><button type="button" data-weight="30">30% stress</button><button type="button" data-weight="100">All stress</button></div></div>
+<noscript><p>Shown at 30% stress. Enable JavaScript to adjust the share.</p></noscript>
+<p id="finding" class="finding" role="status">At 30% stress weight, the risk-aware plan costs €106.30 less per week on average than the minimum expected cost plan.</p>
+<table aria-label="Simulated policy outcomes"><thead><tr><th scope="col">Fixed plan</th><th scope="col">Mean weekly cost</th><th scope="col">Demand met</th><th scope="col">Weeks with a shortage</th></tr></thead><tbody id="policies">
+<tr data-base="25856.936233225224" data-stress="43206.83143225104" data-fill-base="0.8903981874720608" data-fill-stress="0.7645427242643149" data-short-base="0.574" data-short-stress="0.873"><th scope="row">Nominal deterministic</th><td data-label="Weekly cost">€31,061.90</td><td data-label="Demand met">85.26%</td><td data-label="Shortage weeks">66.37%</td></tr>
+<tr data-base="23531.699177441387" data-stress="36799.74719686137" data-fill-base="0.9272266615151222" data-fill-stress="0.830483508266499" data-short-base="0.4692" data-short-stress="0.787"><th scope="row">Expected value</th><td data-label="Weekly cost">€27,512.11</td><td data-label="Demand met">89.82%</td><td data-label="Shortage weeks">56.45%</td></tr>
+<tr data-base="20616.715287674524" data-stress="30001.98621836724" data-fill-base="0.9784447509115511" data-fill-stress="0.9150800247200861" data-short-base="0.3326" data-short-stress="0.7242"><th scope="row">Minimum expected cost</th><td data-label="Weekly cost">€23,432.30</td><td data-label="Demand met">95.94%</td><td data-label="Shortage weeks">45.01%</td></tr>
+<tr data-base="21017.59073040151" data-stress="28712.272858145094" data-fill-base="0.98490192537357" data-fill-stress="0.9335535340161704" data-short-base="0.2418" data-short-stress="0.6146"><th scope="row">Risk-aware (mean-CVaR)</th><td data-label="Weekly cost">€23,326.00</td><td data-label="Demand met">96.95%</td><td data-label="Shortage weeks">35.36%</td></tr>
+</tbody></table></section>
+<div class="notes"><h2>When does the cheaper plan change?</h2>
+<p>The risk-aware plan costs about €401 more per baseline week and €1,290 less per stress week than the minimum expected cost plan. Their average costs are equal at about 23.7% stress weight. Move the slider from 23% to 24% to see the change. The lowest mean cost is highlighted.</p>
+<h2>How to read the comparison</h2>
+<p>Each policy faces the same 5,000 synthetic baseline weeks and 5,000 synthetic stress weeks. The slider weights the two sets of averages. For example, 30% stress combines 70% of the baseline mean with 30% of the stress mean. The plans stay fixed. The weight is hypothetical and the costs are illustrative.</p>
+<p>Demand met is the average fraction of weekly demand fulfilled. A week with even one shortage counts in the last column. A buyer may value reliable supply even when its average cost is higher.</p>
+<div class="links"><a href="https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/summary.csv">Source data ↗</a><a href="https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md">Full results ↗</a><a href="./software.html#supply-chain-decision-lab">Methods and citation</a></div></div></main><footer class="wrap footer"><p>© 2026 Zohreh Kaheh <span>Research &amp; applied analytics</span></p><div><a href="./sources.html">References &amp; credits</a><a href="./sources.html#privacy">Privacy</a><a href="#main">Back to top ↑</a></div></footer></body></html>
